@@ -2,10 +2,6 @@
 
 kwaa's [Agent Skills](https://agentskills.io).
 
-- **Workflow** skills call the others, so install them together.
-- **Engineering** and **Languages** skills work on their own.
-- `kwaa-*` skills follow kwaa's own conventions.
-
 ## Install
 
 With the [skills CLI](https://github.com/vercel-labs/skills), pick skills:
