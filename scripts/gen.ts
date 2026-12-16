@@ -22,11 +22,10 @@ if (pkg == null || typeof pkg !== 'object' || Array.isArray(pkg))
 await sync('package.json', packageText, `${JSON.stringify({ ...pkg, skills: remoteEntries() }, null, 2)}\n`)
 
 const author = 'author' in pkg && typeof pkg.author === 'string' ? pkg.author : 'kwaa'
-const version = 'version' in pkg && typeof pkg.version === 'string' ? pkg.version : '0.0.0'
 const marketplacePath = '.claude-plugin/marketplace.json'
 const marketplaceText = await readFile(join(root, marketplacePath), 'utf8').catch(() => '')
 await mkdir(join(root, '.claude-plugin'), { recursive: true })
-await sync(marketplacePath, marketplaceText, `${JSON.stringify(marketplace(author, version), null, 2)}\n`)
+await sync(marketplacePath, marketplaceText, `${JSON.stringify(marketplace(author), null, 2)}\n`)
 
 const readme = await readFile(join(root, 'README.md'), 'utf8')
 const startMarker = '<!-- skills:start -->'

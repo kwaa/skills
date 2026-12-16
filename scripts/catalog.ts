@@ -32,7 +32,7 @@ export const readFrontmatter = (text: string) => {
   return { description: data.description, name: data.name }
 }
 
-export const marketplace = (owner: string, version: string) => ({
+export const marketplace = (owner: string) => ({
   description: 'kwaa\'s Agent Skills, grouped for installation with the skills CLI.',
   name: 'kwaa',
   owner: { name: owner },
@@ -41,7 +41,6 @@ export const marketplace = (owner: string, version: string) => ({
     name: group.name,
     skills: group.skills.map(skill => `./skills/${skill}`),
     source: './',
-    version,
   })),
 })
 

@@ -14,8 +14,7 @@
         "./skills/kwaa-tickets",
         "./skills/kwaa-outcome-loop"
       ],
-      "source": "./",
-      "version": "0.1.0"
+      "source": "./"
     },
     {
       "description": "Engineering methods and writing that work on their own, in any project.",
@@ -28,8 +27,7 @@
         "./skills/writing",
         "./skills/kwaa-create-pr"
       ],
-      "source": "./",
-      "version": "0.1.0"
+      "source": "./"
     },
     {
       "description": "Rules for one programming language each.",
@@ -38,8 +36,7 @@
         "./skills/kwaa-typescript",
         "./skills/kwaa-rust"
       ],
-      "source": "./",
-      "version": "0.1.0"
+      "source": "./"
     }
   ]
 }
