@@ -1,9 +1,9 @@
 import process from 'node:process'
 
-import { readFile, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 
-import { collectSkills, remoteEntries, renderTable, root } from './catalog.ts'
+import { collectSkills, marketplace, remoteEntries, renderTable, root } from './catalog.ts'
 
 const check = process.argv.includes('--check')
 const sync = async (name: string, current: string, next: string) => {
@@ -20,6 +20,13 @@ const pkg: unknown = JSON.parse(packageText)
 if (pkg == null || typeof pkg !== 'object' || Array.isArray(pkg))
   throw new Error('package.json must be an object')
 await sync('package.json', packageText, `${JSON.stringify({ ...pkg, skills: remoteEntries() }, null, 2)}\n`)
+
+const author = 'author' in pkg && typeof pkg.author === 'string' ? pkg.author : 'kwaa'
+const version = 'version' in pkg && typeof pkg.version === 'string' ? pkg.version : '0.0.0'
+const marketplacePath = '.claude-plugin/marketplace.json'
+const marketplaceText = await readFile(join(root, marketplacePath), 'utf8').catch(() => '')
+await mkdir(join(root, '.claude-plugin'), { recursive: true })
+await sync(marketplacePath, marketplaceText, `${JSON.stringify(marketplace(author, version), null, 2)}\n`)
 
 const readme = await readFile(join(root, 'README.md'), 'utf8')
 const startMarker = '<!-- skills:start -->'

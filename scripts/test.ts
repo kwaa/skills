@@ -36,8 +36,8 @@ try {
   }, null, 2)
   await writeFile(join(directory, 'package.json'), `${consumer}\n`)
   execFileSync('pnpm', ['install', '--ignore-scripts'], { cwd: directory, stdio: 'inherit' })
-  const cli = fileURLToPath(import.meta.resolve('skills-npm/cli'))
-  execFileSync(process.execPath, [cli, '--cwd', directory, '--agents', 'opencode', '--yes'], {
+  const cli = fileURLToPath(import.meta.resolve('skills/bin/cli.mjs'))
+  execFileSync(process.execPath, [cli, 'sync', '--agent', 'opencode', '--yes', '--no-frozen-lockfile'], {
     cwd: directory,
     stdio: 'inherit',
   })

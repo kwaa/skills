@@ -1,0 +1,45 @@
+{
+  "description": "kwaa's Agent Skills, grouped for installation with the skills CLI.",
+  "name": "kwaa",
+  "owner": {
+    "name": "kwaa"
+  },
+  "plugins": [
+    {
+      "description": "kwaa's agent workflow: an orchestrator that delegates to cheaper models, verifies with evidence, tracks work in local Markdown, and runs outcome loops. Uses the other groups.",
+      "name": "workflow",
+      "skills": [
+        "./skills/kwaa-orchestrate",
+        "./skills/kwaa-verify",
+        "./skills/kwaa-tickets",
+        "./skills/kwaa-outcome-loop"
+      ],
+      "source": "./",
+      "version": "0.1.0"
+    },
+    {
+      "description": "Engineering methods and writing that work on their own, in any project.",
+      "name": "engineering",
+      "skills": [
+        "./skills/testing",
+        "./skills/design",
+        "./skills/formal",
+        "./skills/research",
+        "./skills/writing",
+        "./skills/kwaa-create-pr"
+      ],
+      "source": "./",
+      "version": "0.1.0"
+    },
+    {
+      "description": "Rules for one programming language each.",
+      "name": "languages",
+      "skills": [
+        "./skills/kwaa-typescript",
+        "./skills/kwaa-rust"
+      ],
+      "source": "./",
+      "version": "0.1.0"
+    }
+  ]
+}

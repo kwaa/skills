@@ -1,0 +1,7 @@
+interface:
+  display_name: "Outcome loop"
+  short_description: "Improve one measured outcome over many runs"
+  default_prompt: "Use $kwaa-outcome-loop to define and run a loop for this goal."
+
+policy:
+  allow_implicit_invocation: true

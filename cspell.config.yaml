@@ -3,20 +3,64 @@ ignorePaths: []
 dictionaryDefinitions: []
 dictionaries: []
 words:
+  - airi
+  - Amdahl
+  - bootloaders
+  - Andrey
   - anthropics
-  - ayghri
+  - apalis
+  - bakeoff
+  - Bugbot
   - bumpp
+  - CBMC
+  - chrono
+  - clippy
+  - codegen
+  - codemod
+  - combinators
+  - Dafny
+  - datasheet
+  - datasheets
   - Diátaxis
+  - dotenvy
+  - fenix
+  - Frama
+  - frontmatter
+  - gradeable
+  - hillclimb
+  - Kani
+  - Kucherenko
   - kwaa
+  - lockfiles
   - mattpocock
   - moeru
+  - MSRV
+  - oneshot
+  - opencode
+  - ortts
   - oxlint
-  - pocock
+  - pkgroll
+  - plastmem
+  - Pocock
+  - proptest
+  - Prusti
   - pstack
+  - rustls
+  - serde
+  - snmalloc
+  - sorrycc
+  - strawman
+  - Symbi
+  - SymbiYosys
+  - thiserror
   - tsdown
   - turborepo
   - unslop
+  - utoipa
+  - Verilog
+  - Verus
   - vite
   - vitest
+  - Yosys
 ignoreWords: []
 import: []
